@@ -32,5 +32,5 @@
 - 내적동질성 Child의 Identity는 Child이다.
 
 # ES2015
-- ES2015 에서 익명 클래스 처럼 간이 인터페이스(Maker Interface)를 지원한다.
+- ES2015 에서 익명 클래스 처럼 **간이 인터페이스(Maker Interface)**를 지원한다.
 - ES2015 에서 인자가 없는 class는 **(new ClassName).method()** 형태로 쓰는 것이 가능하다.
