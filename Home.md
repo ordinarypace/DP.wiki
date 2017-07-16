@@ -22,9 +22,10 @@
 - 케이스를 담는 구조체를 뜻한다.
 - 분기해서 처리하는 행위를 라우팅이라고 한다.
 
-ES6에서는 익명 클래스 처럼 간이 인터페이스(Maker Interface)를 지원한다.
-필수 : require, mandatory
+**다형성**
+- 대체가능성 Child이기도 하지만 Parent이기도 하다. (new Child instanceof Parent)
+- 내적동질성 Child의 Identity는 Child이다.
 
-ES6에서 인자가 없는 class는 **(new ClassName).method()** 형태로 쓰는 것이 가능하다.
-
-
+# ES2015
+- ES2015 에서 익명 클래스 처럼 간이 인터페이스(Maker Interface)를 지원한다.
+- ES2015 에서 인자가 없는 class는 **(new ClassName).method()** 형태로 쓰는 것이 가능하다.
